@@ -1,0 +1,5 @@
+/home/knight/cpp_pros/net_coding/build/CMakeFiles/edit_cache.dir
+/home/knight/cpp_pros/net_coding/build/CMakeFiles/rebuild_cache.dir
+/home/knight/cpp_pros/net_coding/build/chapter_01/CMakeFiles/hello.dir
+/home/knight/cpp_pros/net_coding/build/chapter_01/CMakeFiles/edit_cache.dir
+/home/knight/cpp_pros/net_coding/build/chapter_01/CMakeFiles/rebuild_cache.dir
